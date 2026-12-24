@@ -21,9 +21,9 @@ app.get('/', (req, res) => {
       <p>Fast and affordable VPN data for everyone.</p>
       <div class="box">
         <h2>Our Plans</h2>
-        <p>Daily Plan - GHS 5</p>
-        <p>Weekly Plan - GHS 20</p>
-        <p>Monthly Plan - GHS 50</p>
+        <p>Daily Plan - GHS 70</p>
+        <p>Weekly Plan - GHS 100</p>
+        <p>Monthly Plan - GHS 150</p>
       </div>
       <a href="https://wa.me/">Chat on WhatsApp to Buy</a>
     </body>
